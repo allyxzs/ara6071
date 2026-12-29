@@ -1,0 +1,33 @@
+{
+ "n": 6071,
+ "name": "Neighborhood Health Planner",
+ "function": "Map of health posts, pharmacies and hospitals",
+ "palette": "#2dd4bf",
+ "layout": "mapgrid",
+ "port": 60710,
+ "defaults": [
+  48.0,
+  18.0,
+  3.0,
+  6.0
+ ],
+ "result": [
+  30,
+  5.0,
+  36.0,
+  37.5
+ ],
+ "inputs": [
+  "Places to map (health posts, pharmacies, hospitals)",
+  "Already mapped",
+  "New places mapped per week",
+  "Weeks of mapping"
+ ],
+ "outputs": [
+  "Still to map",
+  "Needed per week",
+  "Projected mapped",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 106 C60 106 28 72 28 46 a32 32 0 1 1 64 0 C92 72 60 106 60 106Z\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"6\"/><path d=\"M60 34 v24 M48 46 h24\" stroke=\"#2dd4bf\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
